@@ -1,0 +1,114 @@
+<style type="text/css">
+    /* Base resets & font assignment */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Roboto', serif;
+      font-weight: 400;
+      color: #000000;
+      line-height: 1.6;
+      background-color: #ffffff;
+    }
+
+    /* Container Layouts */
+    .ap-container {
+      max-width: 1500px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+    .ap-row {
+      display: flex;
+      flex-wrap: wrap;
+      margin-left: -15px;
+      margin-right: -15px;
+    }
+    .ap-col-left, .ap-col-right {
+      position: relative;
+      width: 100%;
+      padding-left: 15px;
+      padding-right: 15px;
+    }
+
+    /* Responsive Grid for Desktop/Tablet */
+    @media (min-width: 768px) {
+      .ap-col-left {
+        flex: 0 0 50%;
+        max-width: 50%;
+      }
+      .ap-col-right {
+        flex: 0 0 50%;
+        max-width: 50%;
+      }
+    }
+
+    /* Decorative Header/Footer Accent Bar */
+    .element {
+      background-color: #F0FFF0;
+      border: 1px solid #F0FFF0;
+      color: #F0FFF0;
+      line-height: 45px;
+    }
+
+    /* Image Styling */
+    .responsive-img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    h1.brand-heading {
+      text-align: left;
+      border-bottom: 1px solid #000000;
+      padding-bottom: 20px;
+      font-family: 'Roboto Slab', serif;
+      font-weight: 1000;
+      font-size: 50px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    h5.product-title {
+      font-family: 'monospace', sans-serif;
+      font-weight: 500;
+      font-size:1.9rem;
+      margin-top: 15px;
+      margin-bottom: 5px;
+      text-align: left;
+      letter-spacing: 2px;
+    }
+
+     .divider-line {
+      border-bottom: 1px solid #000000;
+      margin: 15px 0;
+    }
+    h5.section-header {
+      font-size: 18px;
+      font-weight: 700;
+      margin-top: 15px;
+      margin-bottom: 8px;
+    }
+    h6.note-header {
+      font-size: 15px;
+      font-weight: 700;
+      font-style: italic;
+      margin-top: 12px;
+      margin-bottom: 4px;
+    }
+    ul.profile-list {
+      list-style-type: disc;
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+    ul.profile-list li {
+      margin-bottom: 4px;
+    }
+    details summary {
+      cursor: pointer;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+  </style>
